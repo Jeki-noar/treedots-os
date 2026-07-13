@@ -1,0 +1,175 @@
+treedots-os/
+├── .env.local
+├── .env.example
+├── .eslintrc.json
+├── .gitignore
+├── next.config.js
+├── package.json
+├── tailwind.config.js
+├── postcss.config.js
+├── tsconfig.json
+│
+├── public/
+│   ├── logo.svg
+│   └── favicon.ico
+│
+├── src/
+│   ├── app/
+│   │   ├── layout.tsx                    # Root layout
+│   │   ├── page.tsx                      # Redirect to /dashboard or /login
+│   │   ├── globals.css
+│   │   │
+│   │   ├── (auth)/
+│   │   │   ├── login/
+│   │   │   │   └── page.tsx              # Login page
+│   │   │   └── layout.tsx
+│   │   │
+│   │   ├── (app)/
+│   │   │   ├── layout.tsx                # App layout (sidebar + topbar)
+│   │   │   ├── dashboard/
+│   │   │   │   └── page.tsx              # Home / dashboard
+│   │   │   │
+│   │   │   ├── company/
+│   │   │   │   ├── page.tsx
+│   │   │   │   ├── org-chart/page.tsx
+│   │   │   │   ├── policy/page.tsx
+│   │   │   │   └── handbook/page.tsx
+│   │   │   │
+│   │   │   ├── supply-chain/
+│   │   │   │   ├── page.tsx
+│   │   │   │   ├── sop/
+│   │   │   │   │   ├── page.tsx          # SOP list
+│   │   │   │   │   └── [slug]/page.tsx   # SOP detail
+│   │   │   │   ├── workflow/
+│   │   │   │   │   ├── page.tsx
+│   │   │   │   │   └── [slug]/page.tsx
+│   │   │   │   ├── kpi/page.tsx
+│   │   │   │   └── forms/page.tsx
+│   │   │   │
+│   │   │   ├── sales/
+│   │   │   │   ├── page.tsx
+│   │   │   │   ├── fmcg/
+│   │   │   │   │   ├── page.tsx
+│   │   │   │   │   ├── sop/
+│   │   │   │   │   │   ├── page.tsx
+│   │   │   │   │   │   └── [slug]/page.tsx
+│   │   │   │   │   ├── workflow/page.tsx
+│   │   │   │   │   ├── kpi/page.tsx
+│   │   │   │   │   └── forms/page.tsx
+│   │   │   │   ├── fresh/
+│   │   │   │   │   └── ... (same structure as fmcg)
+│   │   │   │   ├── principal/
+│   │   │   │   │   └── ...
+│   │   │   │   └── admin/
+│   │   │   │       └── ...
+│   │   │   │
+│   │   │   ├── operations/
+│   │   │   │   ├── page.tsx
+│   │   │   │   ├── warehouse/
+│   │   │   │   │   ├── page.tsx
+│   │   │   │   │   └── sop/[slug]/page.tsx
+│   │   │   │   └── logistics/
+│   │   │   │       ├── page.tsx
+│   │   │   │       └── sop/[slug]/page.tsx
+│   │   │   │
+│   │   │   ├── finance/
+│   │   │   │   ├── page.tsx
+│   │   │   │   ├── ap/page.tsx
+│   │   │   │   ├── ar/page.tsx
+│   │   │   │   ├── treasury/page.tsx
+│   │   │   │   └── fpa/page.tsx
+│   │   │   │
+│   │   │   ├── kpi-dictionary/
+│   │   │   │   ├── page.tsx              # Global KPI list + filter
+│   │   │   │   └── [slug]/page.tsx
+│   │   │   │
+│   │   │   ├── workflow-library/
+│   │   │   │   ├── page.tsx
+│   │   │   │   └── [slug]/page.tsx
+│   │   │   │
+│   │   │   ├── forms/
+│   │   │   │   └── page.tsx
+│   │   │   │
+│   │   │   ├── training/
+│   │   │   │   ├── page.tsx
+│   │   │   │   └── [slug]/page.tsx
+│   │   │   │
+│   │   │   └── search/
+│   │   │       └── page.tsx              # Global search results
+│   │   │
+│   │   └── api/
+│   │       ├── auth/
+│   │       │   └── [...nextauth]/route.ts
+│   │       ├── documents/
+│   │       │   ├── route.ts              # GET list, POST create
+│   │       │   └── [id]/route.ts         # GET, PUT, DELETE
+│   │       ├── kpi/
+│   │       │   └── route.ts
+│   │       └── search/
+│   │           └── route.ts
+│   │
+│   ├── components/
+│   │   ├── layout/
+│   │   │   ├── Sidebar.tsx
+│   │   │   ├── Topbar.tsx
+│   │   │   ├── MobileNav.tsx
+│   │   │   └── Breadcrumb.tsx
+│   │   │
+│   │   ├── ui/
+│   │   │   ├── Button.tsx
+│   │   │   ├── Badge.tsx
+│   │   │   ├── Card.tsx
+│   │   │   ├── Input.tsx
+│   │   │   ├── Modal.tsx
+│   │   │   ├── Table.tsx
+│   │   │   ├── Tabs.tsx
+│   │   │   ├── Avatar.tsx
+│   │   │   └── Skeleton.tsx
+│   │   │
+│   │   ├── documents/
+│   │   │   ├── DocumentCard.tsx
+│   │   │   ├── DocumentList.tsx
+│   │   │   ├── DocumentDetail.tsx
+│   │   │   ├── DocumentEditor.tsx        # Rich text editor (Tiptap)
+│   │   │   └── VersionHistory.tsx
+│   │   │
+│   │   ├── kpi/
+│   │   │   ├── KpiCard.tsx
+│   │   │   └── KpiTable.tsx
+│   │   │
+│   │   ├── search/
+│   │   │   ├── SearchBar.tsx
+│   │   │   └── SearchResults.tsx
+│   │   │
+│   │   └── dashboard/
+│   │       ├── QuickAccessCard.tsx
+│   │       ├── RecentDocs.tsx
+│   │       └── Announcements.tsx
+│   │
+│   ├── lib/
+│   │   ├── supabase/
+│   │   │   ├── client.ts                 # Browser client
+│   │   │   ├── server.ts                 # Server client
+│   │   │   └── types.ts                  # Generated DB types
+│   │   ├── auth/
+│   │   │   └── options.ts                # NextAuth config
+│   │   └── utils.ts                      # cn(), formatDate(), dll
+│   │
+│   ├── hooks/
+│   │   ├── useDocuments.ts
+│   │   ├── useSearch.ts
+│   │   └── useBookmarks.ts
+│   │
+│   ├── types/
+│   │   ├── document.ts
+│   │   ├── kpi.ts
+│   │   └── user.ts
+│   │
+│   └── constants/
+│       ├── navigation.ts                 # Nav tree config
+│       └── divisions.ts                  # Divisi & sub-divisi config
+│
+└── supabase/
+    ├── migrations/
+    │   └── 001_initial_schema.sql
+    └── seed.sql

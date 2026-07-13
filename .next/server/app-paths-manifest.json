@@ -1,0 +1,9 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/page": "app/page.js",
+  "/api/auth/[...nextauth]/route": "app/api/auth/[...nextauth]/route.js",
+  "/(app)/workflow-library/page": "app/(app)/workflow-library/page.js",
+  "/(app)/workflow-library/supply-chain-inbound-po/page": "app/(app)/workflow-library/supply-chain-inbound-po/page.js",
+  "/(app)/dashboard/page": "app/(app)/dashboard/page.js",
+  "/(app)/search/page": "app/(app)/search/page.js"
+}

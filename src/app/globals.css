@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --sidebar-width: 240px;
+  }
+  body {
+    @apply bg-gray-50 text-gray-900 antialiased;
+  }
+}
+
+@layer components {
+  .nav-item {
+    @apply flex items-center gap-2 px-3 py-2 text-sm rounded-lg text-gray-600
+           hover:bg-white hover:text-gray-900 transition-colors duration-150 cursor-pointer;
+  }
+  .nav-item-active {
+    @apply bg-white text-gray-900 font-medium shadow-sm;
+  }
+  .page-container {
+    @apply max-w-6xl mx-auto px-6 py-8;
+  }
+}
